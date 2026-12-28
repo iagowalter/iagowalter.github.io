@@ -5,58 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Compra confirmada | Turbine o Power BI com IA</title>
-<link rel="icon" href="../favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="../favicon.png">
-<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" href="../favicon.ico?v=3" sizes="32x32"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=3"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
 <style>
-@font-face { font-family: 'PlexSerif'; font-display: swap; src: url('../fontes/IBMPlexSerif-Regular.ttf'); font-weight: 400; font-style: normal; }
-@font-face { font-family: 'PlexSerif'; font-display: swap; src: url('../fontes/IBMPlexSerif-Italic.ttf'); font-weight: 400; font-style: italic; }
-@font-face { font-family: 'PlexSans'; font-display: swap; src: url('../fontes/IBMPlexSans-Var.ttf'); font-weight: 100 700; }
-@font-face { font-family: 'PlexCond'; font-display: swap; src: url('../fontes/IBMPlexSansCondensed-SemiBold.ttf'); font-weight: 600; }
-@font-face { font-family: 'PlexCond'; font-display: swap; src: url('../fontes/IBMPlexSansCondensed-Bold.ttf'); font-weight: 700; }
-:root { --tinta:#141922; --azul:#2563EB; --ambar:#F5B83D; --papel:#F2EEE4; --cartao:#FBF8F1; --cinza:#6B7488; --marinho:#0A1020; }
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 18px/1.6 'PlexSerif', Georgia, serif; }
-.wrap { max-width: 820px; margin: 0 auto; padding: 56px 22px 70px; }
-h1, h2 { font-family: 'PlexCond', 'PlexSans', Arial, sans-serif; font-weight: 700; line-height: 1.05; margin: 0; }
-.k { font: 600 12px 'PlexCond'; letter-spacing: .28em; color: var(--azul); text-transform: uppercase; margin-bottom: 10px; }
-h1 { font-size: clamp(38px, 7vw, 62px); color: var(--marinho); margin-bottom: 16px; }
-h1 em { font-style: normal; color: var(--azul); }
-.lead { font: italic 400 21px/1.5 'PlexSerif'; color: #3B4357; margin: 0 0 34px; }
-.passos { list-style: none; padding: 0; margin: 0 0 34px; display: grid; gap: 14px; }
-.passos li { display: flex; gap: 18px; align-items: flex-start; background: var(--cartao); border: 1.5px solid var(--marinho); padding: 18px 20px; }
-.passos b { font: 700 34px/1 'PlexCond'; color: var(--azul); min-width: 26px; }
-.passos strong { display: block; font: 700 20px 'PlexCond'; text-transform: uppercase; letter-spacing: .03em; margin-bottom: 2px; }
-.passos span { font-size: 16px; }
-.aviso { background: var(--ambar); border: 2px solid var(--marinho); box-shadow: 6px 6px 0 var(--marinho); padding: 18px 22px; font: 500 16px/1.5 'PlexSans'; margin-bottom: 34px; }
-.aviso b { font-family: 'PlexCond'; font-size: 18px; }
-.suporte { font: 500 15px/1.6 'PlexSans'; color: var(--cinza); }
-.suporte a { color: var(--azul); }
-@media (max-width: 600px) { body { font-size: 17px; } .passos li { padding: 14px; gap: 14px; } }
+@font-face{font-family:Onest;src:url('../fontes/Onest-Var.woff2') format('woff2');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font:400 18px/1.55 Onest,Arial,sans-serif;color:#0F1728;background:#fff}
+.w{max-width:860px;margin:0 auto;padding:0 22px}
+header{background:#DCE8FF;padding:56px 0 60px}
+h1{font-size:clamp(36px,6vw,60px);font-weight:700;line-height:1.05;letter-spacing:-.045em;margin:14px 0 18px;text-wrap:balance}
+.ok{font-weight:650}.lead{font-size:20px;max-width:620px;color:#2B3A5C}
+ol{list-style:none;padding:24px 0 0}
+li{display:grid;grid-template-columns:56px 1fr;padding:26px 0;border-bottom:1px solid #DAE1EE}
+li>b{font-size:44px;font-weight:700;line-height:1;letter-spacing:-.05em;color:#1D4FD8}
+h2{font-size:23px;font-weight:700;line-height:1.25;letter-spacing:-.025em;margin-bottom:5px}
+.cx{background:#DCE8FF;border-radius:16px;padding:22px 26px;margin:38px 0 26px}
+.nota{font-size:16.5px;color:#4E5A74;padding-bottom:64px}.nota a{color:#1D4FD8}
+@media(max-width:600px){header{padding:38px 0 42px}li{grid-template-columns:42px 1fr}li>b{font-size:36px}}
 </style>
 <!-- Tira do endereço os códigos da compra (token, code_senha) antes de qualquer medição. Manter ANTES do pixel e do GoatCounter. -->
 <script>if(location.search)history.replaceState(null,"",location.pathname);</script>
 <!-- Meta Pixel (conta de anúncios IagoDados - Ebook) -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2931099317290316');fbq('track','PageView');</script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2931099317290316&ev=PageView&noscript=1"/></noscript>
-<!-- fim do Meta Pixel -->
 </head>
 <body>
-<div class="wrap">
-  <div class="k">Compra confirmada</div>
-  <h1>Obrigado! Bem-vindo ao <em>Turbine o Power BI com IA</em></h1>
-  <p class="lead">Seu acesso já está a caminho. Veja abaixo como pegar o material e por onde começar.</p>
-
-  <ol class="passos">
-    <li><b>1</b><div><strong>Abra o e-mail de acesso</strong><span>A Kiwify envia para o e-mail da compra o link da área de membros, em poucos minutos. Se não chegar, olhe o spam e a aba Promoções.</span></div></li>
-    <li><b>2</b><div><strong>Baixe o livro e os arquivos</strong><span>Na área de membros estão o livro em PDF e o pacote com a planilha de exemplo, o modelo pronto (.pbit), as 3 skills e o script de instalação.</span></div></li>
-    <li><b>3</b><div><strong>Comece pelo capítulo 13</strong><span>É o guia rápido: o caminho do zero ao primeiro relatório em dez passos, com a seção certa para consultar se travar.</span></div></li>
-  </ol>
-
-  <div class="aviso"><b>Uso pessoal.</b> O PDF leva uma marca com os seus dados em cada página. Os arquivos são de uso pessoal e intransferível, e o conteúdo não pode ser compartilhado nem revendido.</div>
-
-  <p class="suporte">Não recebeu o acesso, ou ficou com alguma dúvida? Escreva para <a href="https://instagram.com/iago.dados" rel="noopener">@iago.dados</a> no Instagram. Você também tem 7 dias de garantia: se achar que o livro não serve para você, é só pedir o reembolso pela Kiwify.</p>
-</div>
+<header><div class="w">
+<p class="ok">Compra confirmada</p>
+<h1>Obrigado! O seu acesso está a caminho.</h1>
+<p class="lead">Veja como baixar o livro e por onde começar.</p>
+</div></header>
+<main class="w">
+<ol>
+<li><b>1</b><div><h2>Abra o e-mail de acesso</h2><p>A Kiwify envia para o e-mail da compra o link da área de membros, em poucos minutos. Se não chegar, olhe o spam e a aba Promoções.</p></div></li>
+<li><b>2</b><div><h2>Baixe o livro e os arquivos</h2><p>Na área de membros estão o livro em PDF e o pacote com a planilha de exemplo, o modelo pronto (.pbit), as quatro skills e o script de instalação.</p></div></li>
+<li><b>3</b><div><h2>Comece pelo capítulo 13</h2><p>É o guia rápido: o caminho do zero ao primeiro relatório em dez passos, com a seção certa para consultar se travar.</p></div></li>
+</ol>
+<p class="cx"><b>Uso pessoal.</b> O PDF leva uma marca com os seus dados em cada página. Os arquivos são pessoais e intransferíveis: o conteúdo não pode ser compartilhado nem revendido.</p>
+<p class="nota">Não recebeu o acesso ou ficou com alguma dúvida? Escreva para <a href="https://instagram.com/iago.dados" rel="noopener">@iago.dados</a> no Instagram. Você também tem 7 dias de garantia: se achar que o livro não serve para você, peça o reembolso pela Kiwify.</p>
+</main>
 <script data-goatcounter="https://iagodados.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
