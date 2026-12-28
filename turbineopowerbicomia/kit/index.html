@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Kit Financeiro e Estoque para Power BI</title>
 <!-- NÃO apagar os parâmetros do endereço (token): a cobrança de 1 clique da Kiwify depende deles.
-     Por isso também não entra aqui o pixel nem o GoatCounter, que gravariam o token. -->
+     Por isso o pixel e o GoatCounter ficam em medir.html, num iframe que não recebe o token. Não colar o pixel aqui. -->
 <link rel="icon" href="../favicon.ico?v=3" sizes="32x32"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=3"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
 <style>
 @font-face{font-family:Onest;src:url('../fontes/Onest-Var.woff2') format('woff2');font-weight:100 900;font-display:swap}
@@ -66,5 +66,13 @@ setTimeout(function(){s.value="1";s.dispatchEvent(new Event("change",{bubbles:tr
 o.observe(caixa,{childList:true,subtree:true})})();
 </script>
 <script src="https://snippets.kiwify.com/upsell-v2/upsell.min.js"></script>
+<iframe id="medir" src="medir.html" referrerpolicy="no-referrer" title="" aria-hidden="true" tabindex="-1" style="display:none"></iframe>
+<script>
+// Só avisa a medição de que houve o clique; o botão continua sendo tratado pela Kiwify.
+document.addEventListener("click",function(e){
+var b=e.target.closest('[id^="kiwify-upsell-trigger"],[id^="kiwify-upsell-cancel-trigger"]');
+if(b)document.getElementById("medir").contentWindow.postMessage(b.id.indexOf("cancel")>0?"recusar":"aceitar",location.origin);
+},true);
+</script>
 </body>
 </html>

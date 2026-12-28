@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Oferta do kit</title>
+<!-- Medição da página do kit. Roda dentro de um iframe sem parâmetros e sem referência, para o token da compra não chegar à Meta nem ao GoatCounter. -->
+<script>window.goatcounter={allow_frame:true};</script>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2931099317290316');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2931099317290316&ev=PageView&noscript=1"/></noscript>
+<script>
+var pixel=function(){if(window.fbq)fbq.apply(null,arguments)};
+pixel('trackCustom','OfertaKitVista',{content_name:'Kit Financeiro e Estoque',value:47,currency:'BRL'});
+addEventListener('message',function(e){
+if(e.origin!==location.origin||(e.data!=='aceitar'&&e.data!=='recusar'))return;
+pixel('trackCustom',e.data==='aceitar'?'OfertaKitAceitar':'OfertaKitRecusar',{content_name:'Kit Financeiro e Estoque',value:47,currency:'BRL'});
+if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'kit-'+e.data,title:'Clique: kit-'+e.data,event:true});
+});
+</script>
+</head><body><script data-goatcounter="https://iagodados.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
