@@ -323,5 +323,12 @@ DIVIDE([Receita Líquida], [Pedidos])</div><span class="tag">Medidas</span></div
 }
 </script>
 
+<script>
+// Repassa a origem da visita (qual anúncio) para o link de compra
+(function(){var q=new URLSearchParams(location.search);
+document.querySelectorAll('a[href^="https://pay.kiwify.com.br/"]').forEach(function(a){var u=new URL(a.href);
+["src","sck","utm_source","utm_medium","utm_campaign","utm_term","utm_content","s1","s2","s3"].forEach(function(n){var v=q.get(n);if(v)u.searchParams.set(n,v)});
+a.href=u.href})})();
+</script>
 <script data-goatcounter="https://iagodados.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
