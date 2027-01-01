@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Guia grátis | O dashboard feito por IA quebra na segunda-feira?</title>
+<link rel="icon" href="../favicon.ico?v=3" sizes="32x32"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=3"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
+<style>
+@font-face{font-family:Onest;src:url('../fontes/Onest-Var.woff2') format('woff2');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font:400 18px/1.5 Onest,Arial,sans-serif;color:#0F1728;background:#DCE8FF;min-height:100vh;display:grid;place-items:center;text-align:center;padding:32px 22px}
+main{width:100%;max-width:600px}
+.ok{font-weight:650;color:#1D4FD8}
+h1{font-size:clamp(34px,7vw,54px);font-weight:700;line-height:1.06;letter-spacing:-.045em;margin:12px 0 16px;text-wrap:balance}
+.lead{font-size:19px;color:#2B3A5C;text-wrap:balance}
+form,.fim{background:#fff;border-radius:16px;padding:26px;margin:28px 0 0}
+label{display:block;font-weight:650;margin-bottom:10px}
+input[type=email]{width:100%;font:inherit;color:#0F1728;text-align:center;padding:14px;border:2px solid #B9C7E4;border-radius:12px;background:#fff}
+input[type=email]:focus{outline:3px solid #A9C3FF;border-color:#1D4FD8}
+button{width:100%;font:650 18px/1.2 Onest,Arial,sans-serif;color:#fff;background:#1D4FD8;border:0;border-radius:12px;padding:17px;margin-top:12px;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+.erro{color:#A3221B;font-weight:650;font-size:16px}.erro:not(:empty){margin-top:12px}
+.site{position:absolute;left:-9999px}
+h2{font-size:26px;letter-spacing:-.03em;line-height:1.2;margin-bottom:8px}
+[hidden]{display:none}
+</style>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2931099317290316');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2931099317290316&ev=PageView&noscript=1"/></noscript>
+</head>
+<body>
+<main>
+<p class="ok">Guia grátis em PDF, 7 páginas</p>
+<h1>O dashboard feito por IA quebra na segunda-feira?</h1>
+<p class="lead">As 4 perguntas que o seu chefe vai fazer, o jeito certo de usar a IA e um teste para você fazer hoje.</p>
+<form id="f">
+<label for="email">Para qual e‑mail eu envio?</label>
+<input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com" maxlength="120" required>
+<div class="site" aria-hidden="true"><label>Não preencha<input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
+<button id="b">Receber o guia</button>
+<p class="erro" id="erro" role="alert"></p>
+</form>
+<div class="fim" id="fim" role="status" hidden><h2>Pronto! Olhe o seu e‑mail.</h2><p>O guia chega em poucos minutos. Se não aparecer, veja o spam e a aba Promoções.</p></div>
+</main>
+<script>
+const ENDERECO = "https://script.google.com/macros/s/AKfycbx7Ypu7GbP8QpjuaiutYWRHimauU7VQe9eBr5BzYTJ1VcTDTc0LD21LYZi1l70I2Uau/exec"; // programa da planilha (guia_por_email/Codigo.gs)
+const f = document.getElementById("f"), b = document.getElementById("b"), erro = document.getElementById("erro");
+f.addEventListener("submit", async (ev) => {
+  ev.preventDefault(); erro.textContent = ""; b.disabled = true; b.textContent = "Enviando...";
+  try {
+    if (ENDERECO) {
+      const d = new URLSearchParams(new FormData(f));
+      d.set("origem", new URLSearchParams(location.search).get("origem") || "direto");
+      const r = await (await fetch(ENDERECO, { method: "POST", body: d })).json();
+      if (!r.ok) throw new Error(r.erro);
+    }
+    f.hidden = true; document.getElementById("fim").hidden = false;
+    // Conta o pedido, sem enviar o e-mail. Se o medidor falhar ou estiver bloqueado, a pessoa não vê erro
+    try { window.fbq && fbq("track", "Lead"); window.goatcounter && goatcounter.count({ path: "guia-pedido", title: "Pediu o guia", event: true }); } catch (e) { console.warn(e); }
+  } catch (e) {
+    erro.textContent = e.message === "email" ? "Confira o e‑mail digitado." : "Não consegui enviar agora. Tente de novo em um minuto.";
+    b.disabled = false; b.textContent = "Receber o guia";
+  }
+});
+</script>
+<script data-goatcounter="https://iagodados.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
